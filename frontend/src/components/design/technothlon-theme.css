@@ -1,0 +1,40 @@
+:root {
+  --techno-purple: #5840f4;
+  --techno-indigo: #4b4bef;
+  --techno-cream: #fafaf4;
+  --techno-paper: #f4f1e2;
+  --techno-paper-deep: #e8e3cf;
+  --techno-orange: #f59e0b;
+  --techno-orange-hot: #ff5252;
+  --techno-green: #03af65;
+  --techno-blue: #3498db;
+  --techno-text: #333;
+  --techno-muted: #666;
+  --techno-border: #dadad8;
+  --techno-shadow: 0 8px 25px #0000001a;
+  color: var(--techno-text);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: .55;
+}

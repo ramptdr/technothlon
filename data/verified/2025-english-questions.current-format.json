@@ -1,0 +1,2491 @@
+{
+  "year": 2025,
+  "language": "english",
+  "status": "manual_check_done",
+  "format": "experience-technothlon-question-schema-v1",
+  "questions": [
+    {
+      "_id": "2025-juniors-en-q01",
+      "source": {
+        "year": 2025,
+        "squad": "juniors",
+        "language": "english",
+        "paper": "juniors-english-2025",
+        "questionNo": 1,
+        "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+        "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+      },
+      "display": {
+        "letter": "A",
+        "title": "Gateway Keyholes",
+        "story": [
+           "Dracula is confident no human will ever find Hotel Transylvania. But even if they do, standing between the outside world and Hotel Transylvania is an ever-enchanted gateway that only opens under one of two conditions: either the visitor pays in monster currency or they solve the lock puzzle. There is no way a human is getting in!"
+        ],
+        "question": [
+"The grid on the gateway has 16 keyholes arranged in a 4 x 4 array, each keyhole oriented either horizontally or vertically.", "To open the gate, all the keyholes must be vertically oriented. When a keyhole is switched to another position, all other keyholes in the same row and column automatically switch their positions (see diagram).",
+"How many moves does it take from the initial to the final configuration?"
+        ],
+        "options": [
+  {
+    "id": "A",
+    "text": "13"
+  },
+  {
+    "id": "B",
+    "text": "14"
+  },
+  {
+    "id": "C",
+    "text": "15"
+  },
+  {
+    "id": "D",
+    "text": "16"
+  }],
+      "assets": [
+    {
+      "type": "image",
+      "src": "/questions/2025/juniors/q01-main.png",
+      "alt": "Initial and final 4 by 4 keyhole configuration diagram",
+      "required": true
+    }
+  ]
+      },
+      "answer": {
+        "type": "mcq",
+        "correct": "B",
+        "accepted": [
+          "B",
+          "b",
+          "14"
+        ],
+        "caseSensitive": false
+      },
+      "scoring": {
+        "points": 100,
+        "negativePoints": 0
+      },
+      "tags": [],
+      "difficulty": 1,
+      "status": "reviewed",
+      "review": {
+        "textVerified": true,
+        "answerVerified": true,
+        "assetsVerified": true
+      }
+    },
+   {
+  "_id": "2025-juniors-en-q02",
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 2,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "B",
+
+    "title": "Skeleton Guards",
+
+    "story": [
+      "To ensure the party goes smoothly without any unwanted intrusions—no one wants a repeat of The Great Werepup Stampede from last year—Dracula has taken extra precautions tonight.",
+      "He stations a squad of loyal skeletons dressed in suits of enchanted armor around the party venue."
+    ],
+
+    "question": [
+      "The walls of the venue form a polygon with 48 sides, whose sides can be of any size. The skeletons are placed at fixed locations inside the gallery.",
+      "Assuming that the skeletons can turn their heads but do not walk around, what is the minimum number of skeletons needed to ensure that every inch of the venue can be observed?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "48"
+      },
+      {
+        "id": "B",
+        "text": "24"
+      },
+      {
+        "id": "C",
+        "text": "16"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "C",
+    "accepted": [
+      "C",
+      "c",
+      "16"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "geometry",
+    "visibility",
+    "art-gallery-theorem"
+  ],
+
+  "difficulty": 1,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-juniors-en-q03",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 3,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "C",
+
+    "title": "Mavis's Secret Message",
+
+    "story": [
+      "The castle is alive with excitement as all the guests finally arrive. But amidst all the chaos, Dracula has one final surprise planned for Mavis. For years, all she has ever wanted was to visit the world of humans.",
+      "And today, Dracula has decided to finally fulfil her wish—on his terms, of course. He walks into Mavis's room holding a mysterious velvet pouch and says, \"You'll have to decode your gift!\""
+    ],
+
+    "question": [
+      "Dracula hands Mavis a deck of 18 special lettered cards. When placed in the correct sequence, the cards reveal a meaningful phrase. Mavis must follow the following placement rule: Starting with the top of the deck, place the first card on the table. Move the next card to the bottom of the deck. Repeat this process: place one card, move one card to the bottom, until all cards are placed. If done correctly, the final revealed phrase is: CANTERBURY PILGRIMS",
+      "What was the original position of the letter 'P' in the deck before Mavis began the placing process?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "6"
+      },
+      {
+        "id": "C",
+        "text": "8"
+      },
+      {
+        "id": "D",
+        "text": "10"
+      }
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "B",
+    "accepted": [
+      "B",
+      "b",
+      "6"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "simulation",
+    "sequence",
+    "logic"
+  ],
+
+  "difficulty": 1,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+   {
+  "_id": "2025-juniors-en-q04",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 4,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "D",
+
+    "title": "The Missing Casket Piece",
+
+    "story": [
+      "Lady Isabel, the master casket-maker among the zombies, was entrusted with crafting the lid of the trap—a perfect square, built with precision and the pride of a long family line of expert casket-makers.",
+      "A rectangular strip of gold, measuring 10 inches long and 1/4 inch wide, was to be inlaid, while the rest of the surface had to be filled entirely with wooden pieces, each a perfect square of a different size."
+    ],
+
+    "question": [
+      "The available square dimensions are: 2¾ inches, 2½ inches, 1½ inches, 1 inch, 2 inches, 3 inches, 5 inches, 7 inches and 8 inches, with one square missing.",
+      "All of these pieces must fit together without overlap to form a perfect square lid. The largest possible side length of such a square using this collection is 20 inches.",
+      "What is the side length of the missing square piece needed to complete the casket?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "3.5"
+      },
+      {
+        "id": "B",
+        "text": "5.75"
+      },
+      {
+        "id": "C",
+        "text": "5.25"
+      },
+      {
+        "id": "D",
+        "text": "4.5"
+      }
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "C",
+    "accepted": [
+      "C",
+      "c",
+      "5.25"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "geometry",
+    "area",
+    "squares",
+    "reconstruction"
+  ],
+
+  "difficulty": 1,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+
+   {
+  "_id": "2025-juniors-en-q05",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 5,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "E",
+
+    "title": "Johnny's Escape",
+
+    "story": [
+      "Dracula was on cloud nine and believed nothing could bring him down. That is until the impossible happens: a human stumbles into the castle just as the party reaches full swing. Dracula freezes in disbelief. A human inside Hotel Transylvania. Desperate to keep the guests from noticing, Dracula orders the enchanted door to trap Johnny. The door panics, locks itself, and produces a challenge."
+    ],
+
+    "question": [
+      "The handle of the door glows to reveal an 8×8 grid carved into it, with several gargoyle figurines placed on it. The door tells Johnny that to escape, he must place the eight gargoyles on the grid so that no two are in the same row, column, or diagonal.",
+      "Some tiles are cursed and shaded, meaning no gargoyle can be placed there. One gargoyle is already fixed in position and cannot be moved. Reflections and rotations of solutions count as the same.",
+      "How many distinct solutions can Johnny find?"
+    ],
+
+    "options": [],
+
+    "assets": [
+      {
+        "type": "image",
+        "src": "/questions/2025/juniors/q05-main.png",
+        "alt": "8x8 gargoyle grid with shaded cells and one fixed gargoyle",
+        "required": true
+      }
+    ]
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "1",
+    "accepted": [
+      "1"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "combinatorics",
+    "constraints",
+    "eight-queens",
+    "grid"
+  ],
+
+  "difficulty": 1,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-juniors-en-q06",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 6,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "F",
+
+    "title": "Johnny's Escape - Variant",
+
+    "story": [
+      "Dracula was on cloud nine and believed nothing could bring him down. That is until the impossible happens: a human stumbles into the castle just as the party reaches full swing. Dracula freezes in disbelief. A human inside Hotel Transylvania. Desperate to keep the guests from noticing, Dracula orders the enchanted door to trap Johnny. The door panics, locks itself, and produces a challenge."
+    ],
+
+    "question": [
+      "The handle of the door glows to reveal an 8×8 grid carved into it, with several gargoyle figurines placed on it. The door tells Johnny that to escape, he must place the eight gargoyles on the grid so that no two are in the same row, column, or diagonal.",
+      "Some tiles are cursed and shaded, meaning no gargoyle can be placed there. One gargoyle is already fixed in position and cannot be moved. Reflections and rotations of solutions count as the same.",
+       "If the initial gargoyle was not placed, how many such cases are possible?"
+    ],
+
+
+    "options": [],
+
+    "assets": [
+      {
+        "type": "image",
+        "src": "/questions/2025/juniors/q06-main.png",
+        "alt": "8x8 gargoyle grid with shaded cells",
+        "required": true
+      }
+    ]
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "2",
+    "accepted": [
+      "2"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "combinatorics",
+    "constraints",
+    "eight-queens",
+    "grid"
+  ],
+
+  "difficulty": 2,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+   {
+  "_id": "2025-juniors-en-q07",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 7,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "G",
+
+    "title": "The Castle Logic Puzzle",
+
+    "story": [
+      "As Johnny steps into the castle, he walks straight into chaos. Quasimodo the cook and Griffin the Invisible Man are debating the answer to a logic puzzle. There are screaming matches, flying weapons, and dozens of spectators."
+    ],
+
+    "question": [
+      "The puzzle in question goes like this: Given a string of length n, only two types of operations can be performed on the string.",
+      "Type 1 deletes the 1st character from the left of the string.",
+      "Type 2 deletes the 2nd character from the left of the string.",
+      "Let x be the number of distinct non-empty strings that can be formed by using operation 1 or operation 2 any number of times on the original string: abababababab (6 repetitions of 'ab').",
+      "Let y be the number of distinct non-empty strings that can be formed using the same operations on the original string: abcabcabcabc (4 repetitions of 'abc').",
+      "",
+      "Determine the value of x + y."
+    ],
+
+    "options": [],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "56",
+    "accepted": [
+      "56"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "strings",
+    "combinatorics",
+    "counting",
+    "logic",
+    "state-space"
+  ],
+
+  "difficulty": 2,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+   {
+  "_id": "2025-juniors-en-q08",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 8,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "H",
+
+    "title": "Frank's Anesthesia Experiment",
+
+    "story": [
+      "Meanwhile, Dracula is coming up with ideas to scare Johnny away. Why not, since it worked so well with Mavis. He drags Johnny through the castle's underground tunnels, hoping the eerie silence and flickering torchlight will spook him. They arrive at Frankenstein's lab, where Frank is being absurdly theatrical—cackling, throwing sparks, and waving syringes like a game show host. Can you blame him? It is not often that he gets to flaunt his acting skills.",
+      "Dracula sighs and starts explaining the experiment in his most serious tone, hoping Johnny will get scared. Instead, Johnny leans in and whispers, 'This is so cool.' Dracula sighs again."
+    ],
+
+    "question": [
+      "In the lab, Frank has 240 injections, one of which is an anesthesia injection for a rat. If an anesthetic injection is injected into a rat, it will faint within 24 hours.",
+      "Clarifications:",
+      "• If a rat faints, it cannot be used again.",
+      "• If a rat receives the anesthesia injection, it can faint at any point within a 24-hour window, not necessarily exactly 24 hours after the injection.",
+      "",
+      "What is the minimum number of rats needed to determine which injection contains the anesthesia and to achieve this in 48 hours?"
+    ],
+
+    "options": [],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "5",
+    "accepted": [
+      "5"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "information-theory",
+    "combinatorics",
+    "binary-encoding",
+    "poisoned-bottle"
+  ],
+
+  "difficulty": 2,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+   {
+  "_id": "2025-juniors-en-q09",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 9,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "I",
+
+    "title": "Mavis's Checker Ring",
+
+    "story": [
+      "It's a gothic castle! Hoping to gain Dracula's favour, Johnny tries to liven up Mavis's birthday party. He finds Mavis and some other guests hunched over a board.",
+      "Mavis explains that it is an older monster logic game and that no one would play with her. Johnny immediately offers to join."
+    ],
+
+    "question": [
+      "Johnny has 65 tokens and wants to place N checkers in a circle, where N ≤ 65. Each checker is either black or white, arranged randomly.",
+      "Mavis then transforms the ring using the following rule:",
+      "• Place a white checker between two checkers of the same colour.",
+      "• Place a black checker between two checkers of opposite colours.",
+      "Afterward, all original checkers are removed, leaving only the newly created ring. This process is repeated indefinitely.",
+      "",
+      "What is the maximum value of N that Johnny can choose while still guaranteeing that all checkers eventually become white?"
+    ],
+
+    "options": [],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "64",
+    "accepted": [
+      "64"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "cellular-automata",
+    "invariants",
+    "binary",
+    "patterns"
+  ],
+
+  "difficulty": 2,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+   {
+  "_id": "2025-juniors-en-q10",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 10,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "J",
+
+    "title": "Quasimodo's Escape Route",
+
+    "story": [
+      "Dracula, running out of ideas, locks Johnny in a room at the far end of the castle, guarded by enchanted suits of armor.",
+      "As he paces outside trying to think of a new way to get rid of him, Quasimodo—now fully convinced Johnny is a human—lurks nearby, looking for a way in.",
+      "To reach Johnny, he must get past the suits of armor.",
+      "They are arranged in a tight formation based on an old strategy game that monsters used to train sentries, played on a 7×7 grid.",
+      "To slip through unnoticed, Quasimodo must make a series of jumps until only one suit of armor remains, ending at Johnny's hideout in the center."
+    ],
+
+    "question": [
+      "The board has 49 positions, though some positions are blocked and cannot be used.",
+      "The board starts with suits of armor in every valid position except the center position (4,4), which is empty.",
+      "",
+      "Rules:",
+      "• A jump consists of a suit of armor moving over an adjacent suit of armor into an empty space directly beyond it.",
+      "• Jumps may only be made horizontally or vertically.",
+      "• The suit of armor that is jumped over is removed from the board.",
+      "• The objective is to reduce the board to a single remaining suit of armor.",
+      "• The final remaining suit of armor must be at the center position (4,4).",
+      "",
+      "What is the minimum number of jumps required to achieve this goal from the initial configuration?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "32"
+      },
+      {
+        "id": "B",
+        "text": "31"
+      },
+      {
+        "id": "C",
+        "text": "30"
+      },
+      {
+        "id": "D",
+        "text": "29"
+      }
+    ],
+
+    "assets": [
+      {
+        "type": "image",
+        "src": "/questions/2025/juniors/q10-main.png",
+        "alt": "7x7 armor board showing the initial configuration and blocked cells",
+        "required": true
+      }
+    ]
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "B",
+    "accepted": [
+      "B",
+      "b",
+      "31"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "peg-solitaire",
+    "grid",
+    "optimization",
+    "search"
+  ],
+
+  "difficulty": 2,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+    {
+  "_id": "2025-juniors-en-q11",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 11,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "K",
+
+    "title": "Dracula's Modified Defense",
+
+    "story": [
+      "Upon sensing Quasimodo's plan, Dracula changes the configuration.",
+      "The enchanted suits of armor remain arranged on the same board used previously, but Dracula imposes an additional restriction before the jumping sequence can begin."
+    ],
+
+    "question": [
+      "The objective remains the same: reduce the board to a single suit of armor located at the center position (4,4).",
+      "",
+      "However, before starting the jumping sequence, only up to 3 suits of armor from any row or column may be removed, except for the central row and the central column.",
+      "",
+      "Using the same board configuration and jumping rules as the previous question, what is the minimum number of jumps required to achieve the goal?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "29"
+      },
+      {
+        "id": "B",
+        "text": "28"
+      },
+      {
+        "id": "C",
+        "text": "27"
+      },
+      {
+        "id": "D",
+        "text": "30"
+      }
+    ],
+
+    "assets": [
+      {
+        "type": "image",
+        "src": "/questions/2025/juniors/q11-main.png",
+        "alt": "7x7 armor board showing the initial configuration and blocked cells",
+        "required": true
+      }
+    ]
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "B",
+    "accepted": [
+      "B",
+      "b",
+      "28"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "peg-solitaire",
+    "grid",
+    "optimization",
+    "constraints",
+    "search"
+  ],
+
+  "difficulty": 2,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+   {
+  "_id": "2025-juniors-en-q12",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 12,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "L",
+
+    "title": "Dracula's Chessboard Palace",
+
+    "story": [
+      "Meanwhile, seeing an opportunity to get out, Johnny joins Mavis on the dance floor as the music swells.",
+      "Laughter fills the air, monsters spin and stomp in time, and for a brief moment, everything feels perfect.",
+      "As they dance, Mavis glances around at the checkered stone tiles beneath them, and something catches her attention—a pattern, a memory, a puzzle in motion.",
+      "She remembers a story her father told her.",
+      "Dracula had designed his palace floor like an 8 × 8 chessboard, each of the 64 rooms having a door on all four walls, for his wife Martha, who loved chess."
+    ],
+
+    "question": [
+      "Originally, all the floors had been white, but Dracula wanted them to alternate like a real chessboard.",
+      "To do this, he walked through the palace, repainting the floor of every room he visited from white to black or from black to white.",
+      "He could only repaint a room by entering it, and whenever he left the palace, he had to reenter through another door.",
+      "Mavis stares at the floor beneath her, the dance steps echoing the painted path.",
+      "",
+      "What is the minimum number of times Dracula should repaint to complete the task efficiently?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "60"
+      },
+      {
+        "id": "B",
+        "text": "30"
+      },
+      {
+        "id": "C",
+        "text": "64"
+      },
+      {
+        "id": "D",
+        "text": "32"
+      }
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "A",
+    "accepted": [
+      "A",
+      "a",
+      "60"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "graph-theory",
+    "chessboard",
+    "paths",
+    "optimization",
+    "logic"
+  ],
+
+  "difficulty": 3,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-juniors-en-q13",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 13,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "M",
+
+    "title": "Dracula's Palace Entrances",
+
+    "story": [
+      "Meanwhile, seeing an opportunity to get out, Johnny joins Mavis on the dance floor as the music swells.",
+      "Laughter fills the air, monsters spin and stomp in time, and for a brief moment, everything feels perfect.",
+      "As they dance, Mavis glances around at the checkered stone tiles beneath them, and something catches her attention—a pattern, a memory, a puzzle in motion.",
+      "She remembers a story her father told her.",
+      "Dracula had designed his palace floor like an 8 × 8 chessboard, each of the 64 rooms having a door on all four walls, for his wife Martha, who loved chess."
+    ],
+
+    "question": [
+      "Originally, all the floors had been white, but Dracula wanted them to alternate like a real chessboard.",
+      "To do this, he walked through the palace, repainting the floor of every room he visited from white to black or from black to white.",
+      "He could only repaint a room by entering it, and whenever he left the palace, he had to reenter through another door.",
+      "",
+      "What is the minimum number of times Dracula would have to leave and re-enter the building?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "12"
+      },
+      {
+        "id": "B",
+        "text": "15"
+      },
+      {
+        "id": "C",
+        "text": "16"
+      },
+      {
+        "id": "D",
+        "text": "18"
+      }
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "A",
+    "accepted": [
+      "A",
+      "a",
+      "12"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "graph-theory",
+    "paths",
+    "optimization",
+    "chessboard",
+    "euler-path"
+  ],
+
+  "difficulty": 3,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-juniors-en-q14",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 14,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "N",
+
+    "title": "Mavis's Chessboard Knights",
+
+    "story": [
+      "Meanwhile, seeing an opportunity to get out, Johnny joins Mavis on the dance floor as the music swells.",
+      "Laughter fills the air, monsters spin and stomp in time, and for a brief moment, everything feels perfect.",
+      "As they dance, Mavis glances around at the checkered stone tiles beneath them.",
+      "The floor reminds her of her father's chessboard palace, and she begins imagining an unusual chess puzzle."
+    ],
+
+    "question": [
+      "Suppose Mavis decides to play chess on the palace floor.",
+      "What is the smallest possible number of knights required so that every square of the 8 × 8 board is either occupied by a knight or attacked by at least one knight?",
+      "Additionally, every knight placed on the board must itself be protected by another knight.",
+      "",
+      "What is this minimum number of knights?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "14"
+      },
+      {
+        "id": "B",
+        "text": "10"
+      },
+      {
+        "id": "C",
+        "text": "16"
+      },
+      {
+        "id": "D",
+        "text": "12"
+      }
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "A",
+    "accepted": [
+      "A",
+      "a",
+      "14"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "chess",
+    "knights",
+    "graph-theory",
+    "domination",
+    "optimization"
+  ],
+
+  "difficulty": 3,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-juniors-en-q15",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 15,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "O",
+
+    "title": "The Oracle's Challenge",
+
+    "story": [
+      "Pretending it's all about protecting Mavis, Dracula decides to go after Johnny—if only to 'fix' the situation his way.",
+      "He gathers his closest friends: Frankenstein, Murray the mummy, Wayne the werewolf, and Griffin the Invisible Man.",
+      "Together, they set off through the Haunted Forest, the cold wind howling through the twisted trees.",
+      "",
+      "After what seemed like endless trudging through fog and gnarled roots, they arrive at a crooked wooden shack tucked deep within the woods.",
+      "Inside, seated by a glowing crystal ball, is the Oracle—a cryptic, floating witch who sees far more than she says.",
+      "She looks up at them with a knowing smile and tells them she can reveal Johnny's whereabouts—but only if they solve a challenge first."
+    ],
+
+    "question": [
+      "An ancient wooden board with an 8×8 grid is given to them, on which eight monster figurines are placed.",
+      "Each figurine was originally placed following a strict rule: no two figurines shared the same row, column, or diagonal.",
+      "The Oracle waves her hand, and suddenly three figurines have been moved to different empty positions.",
+      "The new arrangement still satisfies the original condition that no two figurines share the same row, column, or diagonal.",
+      "",
+      "The Oracle's challenge is to restore the original placement by carefully repositioning the three misplaced figurines.",
+      "Dracula and his friends systematically try every possible valid configuration.",
+      "Eventually, they restore the original arrangement.",
+      "",
+      "Considering reflections and rotations as the same configuration, on which attempt is the original configuration restored?"
+    ],
+
+    "options": [],
+
+    "assets": [
+      {
+        "type": "image",
+        "src": "/questions/2025/juniors/q15-main.png",
+        "alt": "8x8 board with eight monster figurines showing the modified configuration",
+        "required": true
+      }
+    ]
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "2",
+    "accepted": [
+      "2"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "eight-queens",
+    "chessboard",
+    "combinatorics",
+    "symmetry",
+    "search"
+  ],
+
+  "difficulty": 3,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-juniors-en-q16",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 16,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "P",
+
+    "title": "The Pond Fish Challenge",
+
+    "story": [
+      "At the center of the commotion is a pond filled with kids, splashing and cheering.",
+      "A man with a speakerphone stands nearby, excitedly announcing the rules of a puzzling game.",
+      "He has arranged twelve baskets evenly around the pond, placing one fish in each basket."
+    ],
+
+    "question": [
+      "The challenge is as follows:",
+      "Start at any basket of your choice and move in one direction around the pond.",
+      "Pick up a fish, skip over two other fish, and place it in the next basket.",
+      "Repeat this process—taking a fish, passing over two, and placing it—until exactly six fish have been moved.",
+      "",
+      "By the end:",
+      "• Six baskets should each contain two fish.",
+      "• The remaining six baskets should be empty.",
+      "",
+      "Additional clarifications:",
+      "• The two fish being skipped may be in the same basket or in different baskets.",
+      "• It does not matter how many empty baskets are passed.",
+      "• You must continue moving in the same direction and may not reverse direction.",
+      "• The process must finish at the starting basket.",
+      "",
+      "What is the fewest number of laps around the pond that is possible?"
+    ],
+
+    "options": [],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "3",
+    "accepted": [
+      "3"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "combinatorics",
+    "circular-arrangement",
+    "simulation",
+    "optimization"
+  ],
+
+  "difficulty": 3,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-juniors-en-q17",
+
+  "source": {
+    "year": 2025,
+    "squad": "juniors",
+    "language": "english",
+    "paper": "juniors-english-2025",
+    "questionNo": 17,
+    "sourcePdf": "data/pyq_pdfs/2025_juniors_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_juniors_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "Q",
+
+    "title": "Johnny's Box Game",
+
+    "story": [
+      "It is a puzzle game played on a network of lines, similar in spirit to the classic game 'Tic-Tac-Toe'.",
+      "Johnny writes sixteen letters on a slate arranged in four rows and begins by drawing a line connecting A to B.",
+      "The slate is then passed to the old lady, who connects B to C.",
+      "The game continues with players alternately drawing lines between adjacent letters.",
+      "A player scores a box whenever their move completes a square, and may continue playing immediately after scoring."
+    ],
+
+    "question": [
+      "If Johnny were to connect E and F at this stage, the old lady could connect B and F, score one box, and earn another turn.",
+      "However, both players have played carefully and neither has scored a box so far.",
+      "Each player has already made six moves.",
+      "",
+      "The game has now reached a critical position where one player must eventually win.",
+      "Johnny is about to move.",
+      "",
+      "If he connects M and N, his opponent can score four boxes in a single sequence running from H to I.",
+      "Instead, there exists a move that allows Johnny to win all the remaining boxes.",
+      "",
+      "What move should Johnny make, and how many boxes will he win by against the best possible play of the old lady?",
+      "",
+      "Return the sum of:",
+      "• The indices of the two letters connected by Johnny's first move.",
+      "• The number of boxes by which he eventually wins.",
+      "",
+      "For example:",
+      "A has index 1, B has index 2, C has index 3, and so on."
+    ],
+
+    "options": [],
+
+    "assets": [
+      {
+        "type": "image",
+        "src": "/questions/2025/juniors/q17-main.png",
+        "alt": "Four by four letter grid showing the current state of the box game",
+        "required": true
+      }
+    ]
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "22",
+    "accepted": [
+      "22"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "game-theory",
+    "dots-and-boxes",
+    "strategy",
+    "logic",
+    "optimization"
+  ],
+
+  "difficulty": 3,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+ {
+  "_id": "2025-hauts-en-q01",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 1,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "A",
+
+    "title": "Rune Stones",
+
+    "story": [
+      "Inside Berk's great hall, torchlight flickers over eager faces. At the heart of the hall stands Stoick the Vast, chief of Berk, his presence commanding yet kind. By his side, Astrid stands firm and steady, her axe at her side; Fishlegs holds a dragon manual, whispering facts; Snotlout grins, flexing for the crowd; and the twins, Ruffnut and Tuffnut, nudge each other, already plotting mischief. Yet one is missing. \"Hiccup is not here,\" Stoick says quietly, his voice carrying both concern and hope. Tonight, these riders—each with their own strengths and quirks—will face ancient challenges demanding wit, teamwork, and courage.",
+      "",
+      "As the drums echo through the great hall and the villagers settle into silence, Stoick points to a long table beneath the flickering torches."
+    ],
+
+    "question": [
+      "There are fifty rune stones, each labelled with a number from 1 to 50. The rules of the ancient trial are simple yet mysterious.",
+      "Select any two stones and create a new stone labelled with the absolute value of their difference. The two original stones are then removed. With each round, the pile of stones grows smaller until only a single stone remains.",
+      "",
+      "Determine the number of different possible values the final rune stone could have after all 49 rounds."
+    ],
+
+    "helperText": [
+      "Absolute value of a number is its non-negative value. For example, |20| = 20 and |-20| = 20."
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "25",
+    "accepted": [
+      "25"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "number-theory",
+    "invariants",
+    "parity",
+    "logic"
+  ],
+
+  "difficulty": 1,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+   {
+  "_id": "2025-hauts-en-q02",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 2,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "B",
+
+    "title": "The Clan of Warriors",
+
+    "story": [
+      "As the embers of the first trial smolder and the early sun reflects from dragon wings, the young riders gather again on Berk's training grounds. Stoick stands before them, his voice carrying the weight of ancient stories.",
+      "\"Listen well,\" he begins, \"for this riddle has puzzled even the wisest Vikings.\"",
+      "There was once a clan of a thousand warriors, each said to be so mighty that his strength was greater than the combined strength of all the others together. The riders exchange confused looks—how could such a thing be possible?"
+    ],
+
+    "question": [
+      "The young riders puzzle over the riddle and realize that perhaps it is not about real strength, but about numbers. Such a feat would require some warriors to possess negative strength.",
+      "",
+      "What is the smallest number of warriors in this clan who must have had negative strength for this story to be true?"
+    ],
+
+    "helperText": [],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "3",
+    "accepted": [
+      "3"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "inequalities",
+    "number-theory",
+    "proof",
+    "optimization"
+  ],
+
+  "difficulty": 2,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+   {
+  "_id": "2025-hauts-en-q03",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 3,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "C",
+
+    "title": "The River of Oaths",
+
+    "story": [
+      "Gobber—Stoick's closest friend and Berk's most inventive blacksmith—stands beside a sturdy, dragon-carved boat on the riverbank, waving his hook. \"Ah, you lot! Thought you could just fly over, eh? Not today! This river's got more enchantments than a Gronckle's stomach after Snoggletog. No dragon wings allowed—Stoick's orders!\"",
+      "Astrid raises an eyebrow. \"So what's the catch, Gobber?\"",
+      "He grins. \"Simple! You are four couples, there is one boat, and it can hold two people at a time. There's a wee island in the middle for you to use as a pit stop, but here's the Viking twist: No lady can be left with another man unless her own Viking is by her side. Break the rule, and the river will send you splashing back to the start—trust me, it's happened before!\""
+    ],
+
+    "question": [
+      "Four couples must cross the River of Oaths using a boat that can carry at most two people. There is a small island in the middle of the river that may be used as an intermediate stop.",
+      "Constraint:",
+      "No woman may be left with another man unless her own partner is also present.",
+      "",
+      "What is the minimum number of boat trips required to get all four couples safely to the far shore while always respecting the sacred Viking rule?"
+    ],
+
+    "helperText": [
+      "A trip between any two land structures (shore ↔ island or island ↔ shore) counts as one boat trip."
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "18",
+    "accepted": [
+      "18"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "river-crossing",
+    "constraints",
+    "state-space-search",
+    "optimization"
+  ],
+
+  "difficulty": 1,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-hauts-en-q04",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 4,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "D",
+
+    "title": "The Dragon Cipher",
+
+    "story": [
+      "After successfully crossing the River of Oaths, the riders discover an ancient parchment hidden beneath a pile of weathered dragon scales. The parchment contains a strange coded message written in a script no one immediately recognizes.",
+      "Fishlegs eagerly studies the symbols while Astrid keeps watch. Beside the message is a note that appears to contain a clue for deciphering it."
+    ],
+
+    "question": [
+      "The coded message reads:",
+      "\"Qdt kj jkssbjd teft gefwqdj rj bid terwn wrgedw tefi dqqdi teedi eba hkge sbbwdw rj dqqdi tefi gefwqdj.\"",
+      "Beneath the code is the following note:",
+      "\"After deciphering the code, it will be found to involve an arithmetical proposition, which you may answer if you have deciphered it correctly. You can use the given information to decipher the code.\"",
+      "The required proportions of letters in the language are:",
+      "a=85, b=16, c=30, d=44, e=120, f=25, g=17, h=64, i=80, j=4, k=8, l=40, m=30,",
+      "n=80, o=80, p=17, q=5, r=62, s=80, t=90, u=34, v=12, w=20, x=4, y=20, z=2.",
+      "",
+      "After deciphering the message and solving the resulting arithmetic proposition, what value is obtained?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "0.75"
+      },
+      {
+        "id": "B",
+        "text": "0.5"
+      },
+      {
+        "id": "C",
+        "text": "0.25"
+      },
+      {
+        "id": "D",
+        "text": "1.25"
+      }
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "C",
+    "accepted": [
+      "C",
+      "c",
+      "0.25"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "cryptography",
+    "frequency-analysis",
+    "substitution-cipher",
+    "logic",
+    "arithmetic"
+  ],
+
+  "difficulty": 1,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-hauts-en-q05",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 5,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "E",
+
+    "title": "The Octagonal Switches",
+
+    "story": [
+      "Steel flashed as Astrid sliced through her ropes in one swift motion. She tossed the blade to Hiccup, who freed himself just as quickly. Toothless and Stormfly broke their restraints with a roar, sending two trappers crashing into the shadows. Without a word, they ran through a narrow tunnel and into a vast, torch-lit chamber.",
+      "At the far end stood a towering iron door covered in glowing runes. A single bulb hung above it—dark and still. In the center of the room, a stone pedestal shaped like an octagon held eight identical buttons, one at each corner. The floor beneath their feet pulsed faintly with ancient light."
+    ],
+
+    "question": [
+      "Hiccup steps closer and reads the inscription carved into the stone:",
+      "\"Eight hidden switches must be on. Press any set. After each attempt, the octagon spins. Only when all are active will the door open.\"",
+      "Astrid presses a button. The pedestal spins with a heavy grind. The bulb flickers, then goes dark. \"We can't see what's on,\" she says.",
+      "",
+      "How many moves will guarantee that all eight switches can be turned on and the door opened, regardless of how the octagon rotates after each move?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "255"
+      },
+      {
+        "id": "B",
+        "text": "256"
+      },
+      {
+        "id": "C",
+        "text": "127"
+      },
+      {
+        "id": "D",
+        "text": "128"
+      }
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "A",
+    "accepted": [
+      "A",
+      "a",
+      "255"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "state-space",
+    "switches",
+    "binary",
+    "combinatorics",
+    "adversarial-reasoning"
+  ],
+
+  "difficulty": 3,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-hauts-en-q06",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 6,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "F",
+
+    "title": "The Flags of Berk",
+
+    "story": [
+      "As the village scrambled to prepare for Drago's looming threat, Gobber gathered the villagers in the great hall and unfurled Berk's crimson flag with its bold white emblem. \"We need a signal the whole island can see—one that means danger and unity all at once,\" he said, hammer in hand.",
+      "Astrid stepped forward, recalling the ancient Viking tradition of using banners to rally and warn. \"We can't waste cloth,\" she insisted. \"If we cut our Berk flag just right, we could use the same pieces to create both our standard and a special storm signal flag—each one solid, with no seams showing.\"",
+      "The villagers huddled around a long table, sketching, measuring, and debating the cleverest way to make it work."
+    ],
+
+    "question": [
+      "The challenge is to cut the Berk flag into the minimum possible number of pieces. Using exactly those pieces, it must be possible to assemble both the original Berk flag and the Signal flag shown in the diagram.",
+      "",
+      "What is the minimum total number of cuts required?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "11"
+      },
+      {
+        "id": "B",
+        "text": "10"
+      },
+      {
+        "id": "C",
+        "text": "12"
+      },
+      {
+        "id": "D",
+        "text": "13"
+      }
+    ],
+
+    "assets": [
+      {
+        "type": "image",
+        "src": "/questions/2025/hauts/q06-main.png",
+        "alt": "Berk and Signal flag ",
+        "required": true
+      }
+    ]
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "A",
+    "accepted": [
+      "A",
+      "a",
+      "11"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "geometry",
+    "dissection",
+    "rearrangement",
+    "optimization",
+    "visual-reasoning"
+  ],
+
+  "difficulty": 2,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+  {
+  "_id": "2025-hauts-en-q07",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 7,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "G",
+
+    "title": "The Fading Grid",
+
+    "story": [
+      "Inside the twisting iron corridors of Drago's flagship, Hiccup, Astrid, and Fishlegs sprint through the dim maze while the echo of enemy boots grows louder behind them. Skidding to a halt before a locked gate with no keyhole, they discover a glowing panel covered with tiny squares. Some squares shine grey while the rest remain dull white. Fishlegs kneels beside the panel, eyes bright despite the danger. \"It's a logic lock,\" he murmurs. Above the panel, a message shimmers:",
+      "\"Escape Challenge: The Fading Grid.\""
+    ],
+
+    "question": [
+      "The grid begins with 75 squares colored grey, while all remaining squares are white. At each step, every square examines itself, the square directly above it, and the square directly to its right.",
+      "Update rule:",
+      "• If exactly two or three of these squares are grey, the square becomes grey in the next step.",
+      "• Otherwise, it becomes white.",
+      "",
+      "The gate will open only when every square eventually becomes white.",
+      "",
+      "What is the maximum number of steps required before the entire grid turns white?"
+    ],
+
+    "helperText": [],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "75",
+    "accepted": [
+      "75"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "cellular-automata",
+    "grid",
+    "logic",
+    "invariants",
+    "simulation",
+    "discrete-mathematics"
+  ],
+
+  "difficulty": 2,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-hauts-en-q08",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 8,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "H",
+
+    "title": "The Fortress Pulley",
+
+    "story": [
+      "As Hiccup and Astrid's desperate flight continued, word reached the village of a secret escape route hidden within the old fortress. A precarious pulley system had been rigged at a high window—the only way to smuggle out their beloved dragons and a few trusted riders before Drago's forces closed in. Waiting in the shadows were a powerful Gronckle, a swift Deadly Nadder, and a clever Terrible Terror. Each dragon represented the heart and hope of Berk, and their survival was crucial to the future of the village."
+    ],
+
+    "question": [
+      "The pulley system consists of two baskets. Each basket can hold either:",
+      "• Two dragons, or",
+      "• One dragon and one rider.",
+      "The baskets are balanced purely by weight. At all times, the difference between the total weights in the two baskets may not exceed 15 pounds. If the difference exceeds 15 pounds, the pulley system fails.",
+      "Additional constraints:",
+      "• No one may hold or stabilize the rope.",
+      "• A servant may load the baskets but may never ride in them.",
+      "Weights:",
+      "• Gronckle = 195 lbs",
+      "• Deadly Nadder = 105 lbs",
+      "• Terrible Terror = 90 lbs",
+      "• Dragon Egg = 75 lbs",
+      "",
+      "What is the minimum number of moves required to safely transport all three dragons and the egg to the ground while obeying the pulley's balance rules?"
+    ],
+
+    "helperText": [
+      "A move consists of one complete pulley operation."
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "11",
+    "accepted": [
+      "11"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "logic",
+    "transportation-puzzle",
+    "optimization",
+    "constraints",
+    "state-space-search",
+    "weights"
+  ],
+
+  "difficulty": 3,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+     {
+  "_id": "2025-hauts-en-q09",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 9,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "I",
+
+    "title": "Valka's Token Grid",
+
+    "story": [
+      "That night, under a soft blue glow inside the sanctuary's main chamber, Valka laid out a large cloth grid near the hearth—a relic of her years of solitude. \"I used to play here when I was alone,\" she said. \"But I always imagined Hiccup playing beside me.\"",
+      "Carefully, she placed tokens across a 20×20 grid—100 Embers, 100 Fangs, 100 Gales, and 100 Wyrms—until all 400 squares were filled. Then she looked up with a quiet smile. \"The challenge is simple,\" she said."
+    ],
+
+    "question": [
+      "Before the game begins, you may remove any n tokens from the board. After that, the remaining tokens must be removed one at a time according to the following rules:",
+      "• An Ember may be removed only if all four adjacent squares (up, down, left, and right) are empty.",
+      "• A Fang may be removed only if at least three adjacent squares are empty.",
+      "• A Gale may be removed only if at least two adjacent squares are empty.",
+      "• A Wyrm may be removed only if at least one adjacent square is empty.",
+      "If played correctly, the entire board can eventually be cleared.",
+      "",
+      "What is the minimum number of tokens n that must be removed initially to guarantee that the entire 20×20 grid can eventually be emptied?"
+    ],
+
+    "helperText": [],
+
+    "assets": [
+      {
+        "type": "image",
+        "src": "/questions/2025/hauts/q09-main.png",
+        "alt": "20x20 with initial arrangement of Embers, Fangs, Gales and Wyrms",
+        "required": true
+      }
+    ]
+  },
+
+  "answer": {
+    "type": "integer",
+    "correct": "60",
+    "accepted": [
+      "60"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "grid",
+    "graph-theory",
+    "optimization",
+    "logic",
+    "dependency-removal",
+    "combinatorics"
+  ],
+
+  "difficulty": 3,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+   {
+  "_id": "2025-hauts-en-q10",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 10,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "J",
+
+    "title": "The Sanctuary Balance",
+
+    "story": [
+      "The next morning, as storm clouds gathered over the glacier peaks, Valka led Hiccup into a circular stone chamber at the heart of the sanctuary. The Alpha slumbered in the center, while dozens of dragons roosted in spiraled alcoves branching outward like petals of a flower.",
+      "But there was unease in the air. \"The balance is slipping,\" Valka murmured, tracing the spiral pattern into the sand with her staff. \"Dragons prefer the southern cliff—it is warmer and safer—but this preference weakens the sanctuary. If the balance between all sides is not restored, the Alpha's influence will not hold. They will begin to fight... or flee.\"",
+      "Stoick entered, arms crossed. \"We need to shift them, night by night, until it is even.\" Hiccup nodded. \"But we must do it without ever leaving a quadrant empty.\""
+    ],
+
+    "question": [
+      "The sanctuary is divided into four quadrants.",
+      "On the first night, the southern quadrant contained six times as many dragons as each of the other three quadrants.",
+      "By Tuesday, the imbalance dropped to five times as many.",
+      "By Wednesday, it dropped to four times as many.",
+      "By Thursday, it dropped to three times as many.",
+      "By Friday, it dropped to two times as many.",
+      "Finally, by Saturday, all four quadrants contained the same number of dragons.",
+      "Every quadrant contained at least one dragon on every night.",
+      "",
+      "What is the smallest possible number of dragons that could have been staying in the sanctuary?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "35"
+      },
+      {
+        "id": "B",
+        "text": "24"
+      },
+      {
+        "id": "C",
+        "text": "32"
+      },
+      {
+        "id": "D",
+        "text": "16"
+      }
+    ],
+
+    "assets": [
+      {
+        "type": "image",
+        "src": "/questions/2025/hauts/q10-main.png",
+        "alt": "Dragon sanctuary divided into four quadrants",
+        "required": true
+      }
+    ]
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "C",
+    "accepted": [
+      "C",
+      "c",
+      "32"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "number-theory",
+    "ratios",
+    "divisibility",
+    "logic",
+    "optimization"
+  ],
+
+  "difficulty": 2,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+{
+  "_id": "2025-hauts-en-q11",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 11,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "K",
+
+    "title": "The Sanctuary Magic Square",
+
+    "story": [
+      "Lightning flashed outside as Hiccup, Stoick, and Valka hurried into the sanctuary's ancient heart. There, beneath the mossy floor, they discovered a glowing stone panel carved with a 4×4 grid of numbers.",
+      "The grid flickered, its magic clearly failing. Valka knelt beside it. \"This is the sanctuary's control chamber. For generations, this grid has protected us. It's a magic square—every row, column, and diagonal once added up to the same number. That's what kept the sanctuary's spell strong.\"",
+      "Stoick peered at the numbers. \"But it's all jumbled up now. Some of these numbers are in the wrong places.\"",
+      "Valka nodded. \"If the grid isn't restored, the spell will collapse. Even the Alpha's roar could break through these walls and endanger every dragon inside.\"",
+      "Hiccup studied the grid carefully.\"The number 1 is still in its correct position. But the rest are scrambled. We cannot simply pick up the tiles. The magic is delicate. We may only cut the grid into pieces, then rearrange and rejoin them. Every cut weakens the spell, so we must use as few as possible.\""
+    ],
+
+    "question": [
+      "The original 4×4 grid was a valid magic square, meaning every row, column, and diagonal summed to the same value. The number 1 remains fixed in its correct location, but the remaining numbers have been scrambled. The grid may only be restored by cutting it into pieces and rearranging those pieces.",
+      "",
+      "What is the smallest number of cuts required to restore the magic square, and which numbers must remain together in a single patch?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "7 cuts — 15, 5, 12, 10, 4"
+      },
+      {
+        "id": "B",
+        "text": "5 cuts — 1, 8"
+      },
+      {
+        "id": "C",
+        "text": "4 cuts — 16, 2, 13, 7, 9"
+      },
+      {
+        "id": "D",
+        "text": "6 cuts — 14, 3, 7, 13"
+      }
+    ],
+
+    "assets": [
+      {
+        "type": "image",
+        "src": "/questions/2025/hauts/q11-main.png",
+        "alt": "4x4 magic square showing initial arrangement",
+        "required": true
+      }
+    ]
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "A",
+    "accepted": [
+      "A",
+      "a",
+      "7 cuts",
+      "15, 5, 12, 10, 4"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "magic-square",
+    "geometry",
+    "dissection",
+    "rearrangement",
+    "logic",
+    "optimization"
+  ],
+
+  "difficulty": 3,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+}, 
+   {
+  "_id": "2025-hauts-en-q12",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 12,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "L",
+
+    "title": "The Beacon Lanterns",
+
+    "story": [
+      "Valka ascended the jagged path to the ancient beacon clearing—a sacred place where enchanted lanterns floated silently, their golden light flickering weakly against the howling wind.",
+      "\"These lanterns are our last hope,\" Valka murmured, her eyes scanning the drifting lights. When arranged in five straight lines of four lanterns each, their glow sends a magical signal to the elder Alpha dragons beyond the sea. But centuries of neglect and the storm's fury have scattered them."
+    ],
+
+    "question": [
+      "Valka studies the lanterns carefully. \"To reignite the beacon, I must move as few lanterns as possible to restore the pattern.\" The goal is to arrange the lanterns so that they form exactly five straight lines, each containing four lanterns.",
+      "",
+      "What is the minimum number of lanterns that must be moved?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "5"
+      }
+    ],
+
+    "assets": [
+      {
+        "type": "image",
+        "src": "/questions/2025/hauts/q12-main.png",
+        "alt": "Lantern arrangement showing the scattered beacon pattern",
+        "required": true
+      }
+    ]
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "B",
+    "accepted": [
+      "B",
+      "b",
+      "3"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "geometry",
+    "visual-reasoning",
+    "arrangement",
+    "optimization",
+    "recreational-mathematics"
+  ],
+
+  "difficulty": 2,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+},
+   
+{
+  "_id": "2025-hauts-en-q13",
+
+  "source": {
+    "year": 2025,
+    "squad": "hauts",
+    "language": "english",
+    "paper": "hauts-english-2025",
+    "questionNo": 13,
+    "sourcePdf": "data/pyq_pdfs/2025_hauts_english_paper.pdf",
+    "sourceAnswerKey": "data/pyq_pdfs/2025_hauts_english_answer.pdf"
+  },
+
+  "display": {
+    "letter": "M",
+
+    "title": "The Passing of Cards",
+
+    "story": [
+      "Hiccup looked around the room, his voice steady but warm. \"After the battle, it wasn't just strength that would keep Berk safe—it was the trust, wisdom, and unity forged in moments like these, where even a simple puzzle could remind us how to stand together.\"",
+      "He held up two worn cards, their numbers faded but still clear.",
+      "\"During the war, each of us held exactly two cards numbered from 1 to N.\"", 
+      "\"Every number appeared on exactly two cards distributed among us.\""
+    ],
+
+    "question": [
+      "At a single signal, everyone simultaneously passed the card with the smaller number to the person immediately on their right. Immediately after the pass, it is possible that some person ends up holding both cards bearing the same number.",
+      "",
+      "For which value of N can this occur?"
+    ],
+
+    "options": [
+      {
+        "id": "A",
+        "text": "10"
+      },
+      {
+        "id": "B",
+        "text": "15"
+      },
+      {
+        "id": "C",
+        "text": "26"
+      },
+      {
+        "id": "D",
+        "text": "36"
+      }
+    ],
+
+    "assets": []
+  },
+
+  "answer": {
+    "type": "mcq",
+    "correct": "D",
+    "accepted": [
+      "D",
+      "d",
+      "36"
+    ],
+    "caseSensitive": false
+  },
+
+  "scoring": {
+    "points": 100,
+    "negativePoints": 0
+  },
+
+  "tags": [
+    "combinatorics",
+    "graph-theory",
+    "invariants",
+    "logic",
+    "arrangements"
+  ],
+
+  "difficulty": 3,
+
+  "status": "reviewed",
+
+  "review": {
+    "textVerified": true,
+    "answerVerified": true,
+    "assetsVerified": true
+  }
+} 
+
+  ]
+}
